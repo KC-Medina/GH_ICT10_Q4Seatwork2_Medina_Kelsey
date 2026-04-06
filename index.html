@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.3.1/core.js"></script>
+    <title> Seatwork 2: My Classmates </title>
+
+    <style>
+       
+        .main-box {
+            width: 350px; 
+            border: 15px solid rgb(180, 69, 224);
+            padding: 50px;
+            margin: 20px auto; 
+            background-color: #f9f9f9;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 8px;
+            box-sizing: border-box; 
+        }
+
+        #output {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px dashed #ccc;
+            color: #333;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: rgb(72, 29, 88);
+        }
+    </style>
+
+
+    
+</head>
+<body>
+    <h2><b> Grade 10 Classmates System </b></h2>
+    <form>
+        <input type="text" id="name1" placeholder="Enter classmate's name"><br>
+        <input type="text" id="section1" placeholder="Enter classmate's section"><br>
+        <input type="text" id="subject1" placeholder="Enter classmate's favorite subject"><br>
+        <input type="button" py-click="add_classmate" value="Add Classmate">
+        <input type="button" py-click="display_all" value="Show List">
+    </form>
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
